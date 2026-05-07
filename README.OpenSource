@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "SMHasher",
+        "License": "MIT",
+        "License File": "../LICENSE",
+        "Version Number": "0ff96f7835817a27d0487325b6c16033e2992eb5",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/smhasher.git@0ff96f7835817a27d0487325b6c16033e2992eb5",
+        "Description": "第三方软件smhasher，哈希函数测试套件"
+    }
+]
